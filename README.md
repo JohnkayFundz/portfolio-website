@@ -1,139 +1,52 @@
-<div align="center">
+# John Kalumba — Developer Portfolio
 
-# 👋 Hi, I'm John Kalumba
+A responsive portfolio for **John Kalumba (JohnKay Fundz)**, a Lagos-based full-stack JavaScript developer building practical web applications, business websites and e-commerce experiences.
 
-### 💻 Web Developer in Progress | 🚀 Future Founder | 🌍 Tech Explorer
+**Live portfolio:** https://johnkay-fundz-showcase.vercel.app/  
+**GitHub:** https://github.com/JohnkayFundz  
+**Email:** johnkayfundz@gmail.com
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=3000&pause=1000&center=true&vCenter=true&width=700&lines=Learning+Web+Development;Building+Projects+Every+Week;Turning+Skills+Into+Income;Future+Freelancer+and+Founder" />
+## Featured work
 
-![](https://komarev.com/ghpvc/?username=JohnkayFundz&label=Profile+Views)
+| Project | What it demonstrates | Live experience |
+|---|---|---|
+| SiteLift | Google Lighthouse audits, practical website review and reporting | https://sitelift.vercel.app/ |
+| Berry Store | Multi-category storefront showcase and administration workflows | https://berry-store-liart.vercel.app/ |
+| Spendwise | Local-first NGN finance tracking, budgets, backups and optional manual sync | https://expense-tracker-git-main-deejayjohnkay-1047s-projects.vercel.app/ |
+| TechStore Pro | MERN storefront, catalogue, customer flows and administration | https://techstore-pro-two.vercel.app/ |
+| Smart Finance Dashboard | Personal finance dashboard, recurring transactions and reporting | https://smart-finance-dashboard-git-main-deejayjohnkay-1047s-projects.vercel.app/ |
+| Ukalism Properties & Autos | Property and vehicle discovery with enquiry and admin interfaces | https://ukalism-real-estate.vercel.app/ |
 
-</div>
+Some projects are demonstrations or showcase previews, not operating businesses. Live payment, inventory, listing and third-party integration status must be verified in each project before being treated as production commerce or live business data.
 
----
+## Services
 
-# 🚀 About Me
+- Business websites and landing pages
+- Responsive website redesigns
+- E-commerce interfaces and custom web applications
+- React / JavaScript development
+- Website performance and technical SEO improvements
+- Bug fixing and interface refinement
 
-I'm passionate about technology, web development, digital creativity, and building projects that create real value.
+Project pricing is scope-based. Requirements, deliverables, timeline and payment milestones are agreed before work begins. No ranking, revenue, traffic or conversion outcomes are guaranteed.
 
-### Current Mission
-- 🌱 Learning modern web development
-- 💻 Building websites and apps
-- 🚀 Growing my GitHub portfolio
-- 💰 Turning tech skills into income
-- 📚 Learning by building real projects
+## Technology
 
----
+HTML, CSS, JavaScript, React, Vite, Node.js, Express, MongoDB, Supabase, GitHub Actions, Playwright, Vercel and Render.
 
-# 🛠️ Tech Stack
+## Quality principles
 
-## Frontend
+- Mobile-first responsive layouts
+- Accessible names, keyboard support and visible focus
+- Clear loading, empty, error and success states
+- Server-side validation and authorization for privileged operations
+- Secrets kept out of client bundles and source control
+- Honest demo/production status and no fabricated business metrics
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+## Contact
 
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-
-## Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-
----
-
-# 🎯 2026 Goals
-
-- [ ] Build 10 portfolio projects
-- [ ] Master JavaScript fundamentals
-- [ ] Learn React
-- [ ] Launch a professional portfolio website
-- [ ] Get my first freelance client
-- [ ] Earn income through tech
+For a project enquiry, email **johnkayfundz@gmail.com** or connect through [GitHub](https://github.com/JohnkayFundz) and [LinkedIn](https://www.linkedin.com/in/john-kalumba-96b437323/).
 
 ---
 
-# 📚 Currently Learning
-
-```txt
-HTML/CSS       ██████████░░ 80%
-JavaScript     ██████░░░░░░ 60%
-Git & GitHub   ████████░░░░ 70%
-React          ███░░░░░░░░░ 30%
-```
-
----
-
-# 🚀 Featured Projects
-
-### 🌐 Portfolio Website
-My personal website showcasing my skills and projects.
-
-### ✅ To-Do App
-Task management app built with JavaScript.
-
-### 🌦 Weather App
-Weather dashboard using APIs.
-
-### 💰 Future Freelance Projects
-Business websites, landing pages, and web applications.
-
----
-
-# 📊 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=JohnkayFundz&show_icons=true&theme=tokyonight)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=JohnkayFundz&layout=compact&theme=tokyonight)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=JohnkayFundz&theme=tokyonight)
-
----
-
-# 🏆 Achievements
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=JohnkayFundz&theme=tokyonight)](https://github.com/ryo-ma/github-profile-trophy)
-
----
-
-# 📈 Contribution Graph
-
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=JohnkayFundz&theme=tokyo-night)
-
----
-
-# 🤝 Let's Connect
-
-- GitHub: https://github.com/JohnkayFundz
-- deejayjohnkay@gmail.com
-- johnkayfundz@gmail.com
-- whatsapp number: +2348188840165
-- calling number: +2348188840165
-
----
-
-# 💭 Personal Motto
-
-> "Learn. Build. Share. Repeat."
-
----
-
-# ⚡ Fun Facts
-
-- 🎵 I enjoy Afrobeats, Hip-Hop, Trap, Blues, Country & Reggae
-- 🌐 I love discovering new technology and internet gems
-- 🍺 Good vibes and good company matter
-- 🚀 Every project gets me one step closer to my goals
-
----
-
-<div align="center">
-
-### ⭐ Thanks for stopping by!
-
-**Building the future one project at a time.**
-
-</div>
+Built by John Kalumba · JohnKay Fundz
